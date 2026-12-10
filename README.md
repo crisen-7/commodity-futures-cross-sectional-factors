@@ -4,7 +4,11 @@
 
 [研究报告](report.md) · [因子族统计](results/factor_families.csv) · [代表因子结果](results/representative_rank_ic.csv)
 
-![商品期货单因子数量与代表因子的历史 Rank IC](figures/research_summary.png)
+## 代表因子表现
+
+![基差、展期、动量与仓单因子的平均 Rank IC 随标签期限变化](figures/rank_ic_by_horizon.png)
+
+[五分组表现与分年 Rank IC](report.md#代表因子表现) · [各期限指标 CSV](results/factor_performance_by_horizon.csv)
 
 ## 运行演示
 
